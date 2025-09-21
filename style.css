@@ -1,0 +1,125 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body styling */
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298); /* Deep blue gradient */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: #fff;
+}
+
+/* Main heading */
+h1 {
+    font-size: 4rem;
+    margin: 2rem 0;
+    color: #ffec99; /* Soft yellow */
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+}
+
+/* Game container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+/* Tic Tac Toe board */
+.game {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5vmin;
+    width: 60vmin;
+    height: 60vmin;
+    background: #18314f; /* Dark blue board */
+    padding: 1rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 0 2rem rgba(0, 0, 0, 0.5);
+}
+
+/* Boxes - clean style */
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 8vmin;
+    background: #ffec99; /* Light yellow */
+    border-radius: 1rem;
+    border: 2px solid #ffe87c;
+    cursor: pointer;
+    color: #e63946; /* Red for X/O */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+    transition: background 0.2s, box-shadow 0.2s;
+    /* NO scale, NO enlargement on click */
+}
+
+/* Hover effect only */
+.box:hover {
+    background: #fff3a5; /* Slight highlight */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* X/O display without size change */
+.box span {
+    display: inline-block;
+    opacity: 1; /* instantly visible */
+}
+
+/* Buttons */
+#reset-btn, #new-btn {
+    padding: 1rem 2rem;
+    font-size: 1.25rem;
+    border-radius: 1rem;
+    border: none;
+    cursor: pointer;
+    background: #0d1b2a; /* Dark navy */
+    color: #ffec99;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    margin-top: 1rem;
+    transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+/* Button hover effect */
+#reset-btn:hover, #new-btn:hover {
+    background: #1b3a57; /* Slightly lighter */
+    box-shadow: 0 6px 14px rgba(0,0,0,0.5);
+    transform: translateY(-2px);
+}
+
+/* Message container */
+.msg-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #ffec99; /* same as boxes */
+    padding: 3rem 4rem;
+    border-radius: 2rem;
+    text-align: center;
+    gap: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 0 2rem rgba(0,0,0,0.4);
+}
+
+/* Message text */
+#msg {
+    font-size: 3rem;
+    color: #e63946; /* Red */
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.25);
+}
+
+/* Hide class */
+.hide {
+    display: none;
+}
